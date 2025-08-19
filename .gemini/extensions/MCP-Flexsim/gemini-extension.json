@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "FlexSimConnector": {
+      "command": "python",
+      "args": [
+        "C:\\Gemini\\MCP-Flexsim\\flexsim_mcp_server.py"
+      ],
+      "enabled": true
+    }
+  }
+}
